@@ -1,0 +1,3 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+# Unified diffs carry a leading context-column space ahead of XNU tab indentation.
+*.patch -whitespace

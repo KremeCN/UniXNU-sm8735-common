@@ -1,0 +1,20 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+schema_version = 2
+
+[soc]
+name = "SM8735"
+id = "sm8735"
+codename = "tuna"
+variants = ["SM8735", "SM8735P"]
+machine = "TUNAP"
+soc_id = 694
+revision = "1.1"
+description = "Qualcomm Snapdragon 8s Gen 4 (SM8735 / TUNA and AP-only SM8735P / TUNAP, soc_id 694 rev 1.1) shared SoC profile"
+source_dtb_sha256 = "7cbc3a082bedc19450c55b966a7edb32f6abbc03225516da7ce5dce750af6b50"
+
+[components]
+include = ["ArmDTPlatform", "ArmCpu", "SoftwareAES", "XnuPrelink", "DarwinBoot"]
+
+[kernel]
+config_fragments = ["arch:configs/common.config", "soc:configs/sm8735.config"]
+patch_series = ["arch:patches/xnu/series", "soc:patches/xnu/series", "os:patches/xnu/series"]

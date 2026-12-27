@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: BSD-2-Clause-Patent
+# SM8735 / SM8735P (Gunyah EL1) shared XNU patch series.
+sheng-platform-power.patch
+gunyah-virtual-timer-only.patch
+sm8735-mpidr-aff1.patch
